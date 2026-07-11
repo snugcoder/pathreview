@@ -1,6 +1,6 @@
 ## Week 7 — Issue selection
 
-**Issue link:** []
+**Issue link:** [https://github.com/snugcoder/pathreview/tree/tree/docs/115-adding-descriptors-for-commit-message-convention]
 
 **Issue title:** Adding Descriptors for Commit Message Conventions in `CONTRIBUTING.md`
 
