@@ -39,7 +39,9 @@ We use [Conventional Commits](https://www.conventionalcommits.org/). Every commi
 [optional footer]
 ```
 
-**Types:** `fix`, `feat`, `test`, `docs`, `refactor`, `perf`, `chore`, `ci`
+**Types:** `fix`, `feat`, `test`, `docs`, `refactor`, `perf`, `chore`, `ci` 
+
+[Example Types](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#type)
 
 **Scopes:** `ingestion`, `rag`, `agent`, `safety`, `api`, `frontend`
 

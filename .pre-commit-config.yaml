@@ -14,5 +14,7 @@ repos:
     rev: v1.8.0
     hooks:
       - id: mypy
-        additional_dependencies: [types-redis]
+        # cryptography<49 pin mirrors pyproject.toml: 49.x dropped Intel-macOS
+        # wheels, and this isolated hook env doesn't inherit the project pin.
+        additional_dependencies: [types-redis, "cryptography<49"]
         args: [--ignore-missing-imports]

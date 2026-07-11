@@ -18,7 +18,7 @@ PYTEST := $(VENV_BIN)/pytest
 setup: ## First-time setup: venv, deps, migrations, seed data
 	python -m venv .venv || python3 -m venv .venv
 	$(PYTHON) -m pip install --upgrade pip setuptools wheel
-	$(PIP) install -e ".[dev]"
+	$(PIP) install --only-binary=cryptography,cffi -e ".[dev]"
 	$(VENV_BIN)/pre-commit install
 	$(VENV_BIN)/alembic upgrade head
 	$(PYTHON) scripts/seed_db.py
